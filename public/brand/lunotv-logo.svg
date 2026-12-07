@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="64" viewBox="0 0 220 64">
+  <g>
+  <defs><mask id="lgm"><rect width="64" height="64" fill="#fff"/><circle cx="41" cy="26" r="17" fill="#000"/></mask></defs>
+  <rect width="64" height="64" rx="14" fill="#1b2a3d"/>
+  <circle cx="30" cy="32" r="19" fill="#f2b632" mask="url(#lgm)"/>
+  <path d="M38 36l11 6.5-11 6.5z" fill="#7fb2ff"/></g>
+  <text x="76" y="43" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#eef3fa">Luno</text>
+  <rect x="152" y="18" width="46" height="30" rx="7" fill="#f2b632"/>
+  <text x="175" y="40" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0d1520">TV</text>
+</svg>
